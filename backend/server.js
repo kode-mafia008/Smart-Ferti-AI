@@ -5,6 +5,7 @@ require("dotenv").config();
 // Import configuration and routes
 const { connectDB } = require("./config/database");
 const authRoutes = require("./routes/authRoutes");
+const predictRoutes = require("./routes/predictRoutes");
 
 // Initialize Express application
 const app = express();
@@ -34,6 +35,9 @@ app.get("/api/health", (req, res) => {
 
 // Authentication routes
 app.use("/api/auth", authRoutes);
+
+// Fertilizer prediction routes (proxy to ML service)
+app.use("/api/predict", predictRoutes);
 
 // Server configuration
 const PORT = process.env.PORT || 5000;

@@ -1,0 +1,152 @@
+{
+  ".vscode/settings.json": {
+    "mtime": 1796124702.1293466,
+    "seen": 1796124981.73965,
+    "ast_hash": "17ce851dfa4827acc16017e07840d50d",
+    "semantic_hash": ""
+  },
+  "backend/config/database.js": {
+    "mtime": 1796124702.1295767,
+    "seen": 1796124981.739653,
+    "ast_hash": "37377d4227253f1ab372fa44aa91c4ca",
+    "semantic_hash": ""
+  },
+  "backend/controllers/authController.js": {
+    "mtime": 1796124702.129705,
+    "seen": 1796124981.739655,
+    "ast_hash": "99172a15a02c905014aee0308bef23fd",
+    "semantic_hash": ""
+  },
+  "backend/package.json": {
+    "mtime": 1796124884.2282736,
+    "seen": 1796124981.739656,
+    "ast_hash": "a818b2da9af66a5bd93a54e3e9078dfe",
+    "semantic_hash": ""
+  },
+  "backend/routes/authRoutes.js": {
+    "mtime": 1796124702.306982,
+    "seen": 1796124981.739657,
+    "ast_hash": "88b4071b6fa981f52ef3fe4927e6d3e9",
+    "semantic_hash": ""
+  },
+  "backend/routes/predictRoutes.js": {
+    "mtime": 1796124878.5606973,
+    "seen": 1796124981.739657,
+    "ast_hash": "dced524936f7f27b156a15d6e96231a6",
+    "semantic_hash": ""
+  },
+  "backend/server.js": {
+    "mtime": 1796124878.5693448,
+    "seen": 1796124981.7396579,
+    "ast_hash": "53ca3fbff5a010da36e9b75e9500eaed",
+    "semantic_hash": ""
+  },
+  "backend/tests/predictRoutes.test.js": {
+    "mtime": 1796124878.5659733,
+    "seen": 1796124981.739659,
+    "ast_hash": "806113bbb86a1dbc0aaf6a941d1f0431",
+    "semantic_hash": ""
+  },
+  "frontend/js/auth.js": {
+    "mtime": 1796124702.3077521,
+    "seen": 1796124981.73966,
+    "ast_hash": "2e05d9786dfb07f5f844897d2a76083b",
+    "semantic_hash": ""
+  },
+  "frontend/js/script.js": {
+    "mtime": 1796124702.307928,
+    "seen": 1796124981.73966,
+    "ast_hash": "187e245da3e5c21e5c2e6585c32fdf5e",
+    "semantic_hash": ""
+  },
+  "ml/app.py": {
+    "mtime": 1796124702.3087718,
+    "seen": 1796124981.739661,
+    "ast_hash": "dd55aa226cbf2fea85fb8c1a369faa85",
+    "semantic_hash": ""
+  },
+  "ml/predict.py": {
+    "mtime": 1796124702.310141,
+    "seen": 1796124981.7396622,
+    "ast_hash": "491df6627157f6f3411610b30850528d",
+    "semantic_hash": ""
+  },
+  "ml/preprocessing.py": {
+    "mtime": 1796124702.3102624,
+    "seen": 1796124981.7396631,
+    "ast_hash": "2a9cbec83093d10ad657803a48648e2a",
+    "semantic_hash": ""
+  },
+  "ml/train.py": {
+    "mtime": 1796124702.310435,
+    "seen": 1796124981.7396631,
+    "ast_hash": "291e856c5b8c3a457e0cc1c3a82efa26",
+    "semantic_hash": ""
+  },
+  ".claude/memory/MEMORY.md": {
+    "mtime": 1796124980.9890277,
+    "seen": 1796124981.7396638,
+    "ast_hash": "3b688e53d39b1fabc1bee4acbd4223c9",
+    "semantic_hash": ""
+  },
+  ".claude/memory/prediction_flow.md": {
+    "mtime": 1796124980.9885027,
+    "seen": 1796124981.7396648,
+    "ast_hash": "5dced68429b0c551ff0f1f104c46d948",
+    "semantic_hash": ""
+  },
+  ".claude/plans/recommation-page-issues-generate-eventual-hearth.md": {
+    "mtime": 1796124828.2123523,
+    "seen": 1796124981.7396648,
+    "ast_hash": "e5e2f53ea9d732af20fd94648037a809",
+    "semantic_hash": ""
+  },
+  "frontend/dashboard.html": {
+    "mtime": 1796124702.3072639,
+    "seen": 1796124981.739666,
+    "ast_hash": "ed37716365a0fb9ba17763c5b7285199",
+    "semantic_hash": ""
+  },
+  "frontend/history.html": {
+    "mtime": 1796124702.3073494,
+    "seen": 1796124981.739667,
+    "ast_hash": "ea0f0f1252d64b4c389628102c535c73",
+    "semantic_hash": ""
+  },
+  "frontend/index.html": {
+    "mtime": 1796124702.3075418,
+    "seen": 1796124981.739667,
+    "ast_hash": "4042c7d0d30ac2f49b0170aabd3b22d4",
+    "semantic_hash": ""
+  },
+  "frontend/login.html": {
+    "mtime": 1796124702.3080835,
+    "seen": 1796124981.739668,
+    "ast_hash": "f5c547135d14580b72b50ab48dcf2901",
+    "semantic_hash": ""
+  },
+  "frontend/prediction.html": {
+    "mtime": 1796124867.7563832,
+    "seen": 1796124981.739669,
+    "ast_hash": "59d6d8a2458056b0d1ab7e8535d68ac7",
+    "semantic_hash": ""
+  },
+  "frontend/settings.html": {
+    "mtime": 1796124702.3083236,
+    "seen": 1796124981.73967,
+    "ast_hash": "30a0a2f78f84a373d55e4f5eddc648da",
+    "semantic_hash": ""
+  },
+  "frontend/signup.html": {
+    "mtime": 1796124702.3084679,
+    "seen": 1796124981.73967,
+    "ast_hash": "a53931caf511e820aaaf9540aee20e3b",
+    "semantic_hash": ""
+  },
+  "ml/requirements.txt": {
+    "mtime": 1796124702.3103342,
+    "seen": 1796124981.739671,
+    "ast_hash": "83a6ec2858b78d2fc4235fb18626bbea",
+    "semantic_hash": ""
+  }
+}

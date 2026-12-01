@@ -1,0 +1,1 @@
+- [Prediction flow](prediction_flow.md) — FE → Node /api/predict proxy → Flask ML; payload keys, run/test commands, open follow-ups
