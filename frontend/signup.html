@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Create your FertiAI account.">
+
+    <title>Create Account | FertiAI</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif']
+                    },
+                    colors: {
+                        forest: '#1B4332',
+                        leaf: '#2D6A4F',
+                        mint: '#D8F3DC',
+                        cream: '#F8FAF5'
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .auth-background {
+            background:
+                linear-gradient(rgba(20, 50, 32, 0.78), rgba(20, 50, 32, 0.88)),
+                url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=85');
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .input-field:focus {
+            outline: none;
+            border-color: #2D6A4F;
+            box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.12);
+        }
+    </style>
+</head>
+
+<body class="min-h-screen bg-cream text-gray-800 font-sans">
+
+    <main class="min-h-screen grid lg:grid-cols-2">
+
+        <!-- Left Section -->
+        <section class="auth-background hidden lg:flex flex-col justify-between p-12 text-white">
+
+            <a href="index.html" class="text-3xl font-extrabold tracking-tight text-white">
+                Ferti<span class="text-[#2D6A4F]">AI</span>
+            </a>
+
+            <div class="max-w-lg">
+
+                <span
+                    class="inline-flex items-center bg-white/10 text-mint px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                    Smart Agriculture
+                </span>
+
+                <h1 class="text-5xl font-extrabold leading-tight mb-6">
+                    Grow Smarter.<br>
+                    Farm Better.
+                </h1>
+
+                <p class="text-white/80 text-lg leading-relaxed">
+                    Join FertiAI and discover intelligent fertilizer
+                    recommendations that help you make better
+                    agricultural decisions.
+                </p>
+
+            </div>
+
+            <p class="text-white/60 text-sm">
+                © 2026 FertiAI. All rights reserved.
+            </p>
+
+        </section>
+
+
+        <!-- Right Section -->
+        <section class="relative flex items-center justify-center px-6 py-12 sm:px-10">
+
+            <!-- Back to Home -->
+            <a href="index.html"
+                class="absolute top-6 right-6 text-sm font-semibold text-leaf hover:text-forest transition">
+                ← Back to Home
+            </a>
+
+            <div class="w-full max-w-md">
+
+                <!-- Mobile Logo -->
+                <a href="index.html" class="lg:hidden block text-3xl font-extrabold text-forest mb-10 text-center">
+                    Ferti<span class="text-leaf">AI</span>
+                </a>
+
+
+                <!-- Heading -->
+                <div class="mb-8">
+
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-forest">
+                        Create your account
+                    </h2>
+
+                    <p class="text-gray-500 mt-3">
+                        Join FertiAI to make smarter farming decisions.
+                    </p>
+
+                </div>
+
+
+                <!-- Signup Form -->
+                <form id="signupForm" class="space-y-5">
+
+                    <!-- Full Name -->
+                    <div>
+
+                        <label for="name" class="block text-sm font-semibold text-forest mb-2">
+                            Full Name
+                        </label>
+
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" autocomplete="name"
+                            required
+                            class="input-field w-full px-4 py-3.5 rounded-xl border border-gray-200 bg-white text-gray-800 transition">
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div>
+
+                        <label for="email" class="block text-sm font-semibold text-forest mb-2">
+                            Email Address
+                        </label>
+
+                        <input type="email" id="email" name="email" placeholder="Enter your email address"
+                            autocomplete="email" required
+                            class="input-field w-full px-4 py-3.5 rounded-xl border border-gray-200 bg-white text-gray-800 transition">
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div>
+
+                        <label for="password" class="block text-sm font-semibold text-forest mb-2">
+                            Password
+                        </label>
+
+                        <div class="relative">
+
+                            <input type="password" id="password" name="password" placeholder="Create a password"
+                                autocomplete="new-password" minlength="8" required
+                                class="input-field w-full px-4 py-3.5 pr-20 rounded-xl border border-gray-200 bg-white text-gray-800 transition">
+
+                            <button type="button"
+                                class="toggle-password absolute right-4 top-1/2 -translate-y-1/2 text-sm font-semibold text-leaf hover:text-forest">
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Confirm Password -->
+                    <div>
+
+                        <label for="confirmPassword" class="block text-sm font-semibold text-forest mb-2">
+                            Confirm Password
+                        </label>
+
+                        <div class="relative">
+
+                            <input type="password" id="confirmPassword" name="confirmPassword"
+                                placeholder="Confirm your password" autocomplete="new-password" minlength="8" required
+                                class="input-field w-full px-4 py-3.5 pr-20 rounded-xl border border-gray-200 bg-white text-gray-800 transition">
+
+                            <button type="button"
+                                class="toggle-password absolute right-4 top-1/2 -translate-y-1/2 text-sm font-semibold text-leaf hover:text-forest">
+                                Show
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Terms and Conditions -->
+                    <div class="flex items-start gap-3">
+
+                        <input type="checkbox" id="terms" required class="mt-1 accent-[#2D6A4F] w-4 h-4">
+
+                        <label for="terms" class="text-sm text-gray-600 leading-relaxed">
+
+                            I agree to the
+
+                            <a href="#" class="text-leaf font-semibold hover:underline">
+                                Terms of Service
+                            </a>
+
+                            and
+
+                            <a href="#" class="text-leaf font-semibold hover:underline">
+                                Privacy Policy
+                            </a>.
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- Signup Button -->
+                    <button type="submit"
+                        class="w-full py-3.5 rounded-xl bg-forest hover:bg-leaf text-white font-semibold transition duration-200 shadow-lg shadow-green-900/10">
+                        Create Account
+                    </button>
+
+                </form>
+
+
+                <!-- Login Link -->
+                <p class="text-center text-sm text-gray-500 mt-8">
+
+                    Already have an account?
+
+                    <a href="login.html" class="text-leaf font-bold hover:text-forest hover:underline">
+                        Log in
+                    </a>
+
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+    <script src="js/auth.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="FertiAI - AI-powered smart fertilizer prediction system.">
+
+    <title>FertiAI - Smart Fertilizer Prediction</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif']
+                    },
+                    colors: {
+                        forest: '#1B4332',
+                        leaf: '#2D6A4F',
+                        mint: '#D8F3DC',
+                        cream: '#F8FAF5'
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+
+<body class="bg-cream text-gray-800 font-sans">
+
+    <!-- Navigation -->
+    <header class="bg-white border-b border-gray-100 sticky top-0 z-50">
+
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <a href="index.html" class="text-2xl font-extrabold text-forest">
+                Ferti<span class="text-leaf">AI</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-600">
+                <a href="#home" class="hover:text-leaf transition">Home</a>
+                <a href="#about" class="hover:text-leaf transition">About</a>
+                <a href="#features" class="hover:text-leaf transition">Features</a>
+            </div>
+
+            <div class="flex items-center gap-3">
+
+                <a href="login.html"
+                    class="hidden sm:inline-block px-5 py-2.5 text-sm font-semibold text-forest hover:text-leaf">
+                    Login
+                </a>
+
+                <a href="signup.html"
+                    class="px-5 py-2.5 bg-forest text-white text-sm font-semibold rounded-lg hover:bg-leaf transition">
+                    Get Started
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="max-w-7xl mx-auto px-6 py-20 md:py-28">
+
+            <div class="grid md:grid-cols-2 gap-14 items-center">
+
+                <div>
+
+                    <span
+                        class="inline-flex items-center bg-mint text-forest px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                        AI-Powered Agriculture
+                    </span>
+
+                    <h1 class="text-4xl md:text-6xl font-extrabold text-forest leading-tight">
+                        Smarter Soil.
+                        <span class="text-leaf">Better Farming.</span>
+                    </h1>
+
+                    <p class="mt-6 text-gray-600 text-lg leading-relaxed max-w-xl">
+                        Make smarter fertilizer decisions with artificial intelligence.
+                        Analyze your soil and discover suitable fertilizer recommendations
+                        for your crops.
+                    </p>
+
+                    <div class="mt-9 flex flex-wrap gap-4">
+
+                        <a href="signup.html"
+                            class="px-7 py-3.5 bg-forest text-white font-semibold rounded-lg hover:bg-leaf transition">
+                            Start Predicting →
+                        </a>
+
+                        <a href="#about"
+                            class="px-7 py-3.5 border border-gray-300 text-forest font-semibold rounded-lg hover:bg-gray-100 transition">
+                            Learn More
+                        </a>
+
+                    </div>
+
+                    <div class="mt-12 flex flex-wrap gap-8">
+
+                        <div>
+                            <h3 class="text-2xl font-bold text-forest">AI</h3>
+                            <p class="text-sm text-gray-500 mt-1">Powered Prediction</p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-2xl font-bold text-forest">Smart</h3>
+                            <p class="text-sm text-gray-500 mt-1">Soil Analysis</p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-2xl font-bold text-forest">Simple</h3>
+                            <p class="text-sm text-gray-500 mt-1">Recommendations</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Hero Image -->
+                <div class="relative">
+
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1000&q=85"
+                        alt="Green agricultural farmland" class="w-full h-[430px] object-cover rounded-3xl shadow-xl">
+
+                    <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-sm p-5 rounded-xl shadow-lg">
+
+                        <p class="text-sm text-gray-500 font-medium">
+                            Intelligent Agriculture
+                        </p>
+
+                        <h3 class="text-xl font-bold text-forest mt-1">
+                            Better Decisions for Better Crops
+                        </h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section id="about" class="bg-white py-20">
+
+            <div class="max-w-5xl mx-auto px-6 text-center">
+
+                <span class="text-leaf font-semibold text-sm uppercase tracking-wider">
+                    About FertiAI
+                </span>
+
+                <h2 class="text-3xl md:text-4xl font-bold text-forest mt-4">
+                    Intelligent Fertilizer Prediction
+                </h2>
+
+                <p class="text-gray-600 leading-relaxed mt-6 max-w-3xl mx-auto">
+                    FertiAI is an AI-based fertilizer prediction system designed
+                    to help users make informed fertilizer decisions using soil
+                    and crop information. It uses machine learning to analyze
+                    input data and predict suitable fertilizer options.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Features Section -->
+        <section id="features" class="py-20">
+
+            <div class="max-w-7xl mx-auto px-6">
+
+                <div class="text-center mb-14">
+
+                    <span class="text-leaf font-semibold text-sm uppercase tracking-wider">
+                        Our Features
+                    </span>
+
+                    <h2 class="text-3xl md:text-4xl font-bold text-forest mt-4">
+                        What FertiAI Offers
+                    </h2>
+
+                    <p class="text-gray-600 mt-4">
+                        Simple tools to support smarter fertilizer decisions.
+                    </p>
+
+                </div>
+
+
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7">
+
+                    <!-- Soil Analysis -->
+                    <div class="bg-white p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition">
+
+                        <div class="w-12 h-12 bg-mint rounded-xl flex items-center justify-center text-2xl">
+                            🌱
+                        </div>
+
+                        <h3 class="text-xl font-bold text-forest mt-6">
+                            Soil Analysis
+                        </h3>
+
+                        <p class="text-gray-600 mt-3 leading-relaxed">
+                            Enter soil properties and crop information to
+                            prepare data for AI-based analysis.
+                        </p>
+
+                    </div>
+
+
+                    <!-- AI Prediction -->
+                    <div class="bg-white p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition">
+
+                        <div class="w-12 h-12 bg-mint rounded-xl flex items-center justify-center text-2xl">
+                            🤖
+                        </div>
+
+                        <h3 class="text-xl font-bold text-forest mt-6">
+                            AI Prediction
+                        </h3>
+
+                        <p class="text-gray-600 mt-3 leading-relaxed">
+                            Use machine learning to predict suitable fertilizer
+                            based on the provided information.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Recommendations -->
+                    <div class="bg-white p-8 rounded-2xl border border-gray-100 hover:shadow-lg transition">
+
+                        <div class="w-12 h-12 bg-mint rounded-xl flex items-center justify-center text-2xl">
+                            🌾
+                        </div>
+
+                        <h3 class="text-xl font-bold text-forest mt-6">
+                            Smart Recommendations
+                        </h3>
+
+                        <p class="text-gray-600 mt-3 leading-relaxed">
+                            View fertilizer predictions to support
+                            informed crop nutrition decisions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Call To Action -->
+        <section class="bg-forest py-20">
+
+            <div class="max-w-4xl mx-auto px-6 text-center">
+
+                <h2 class="text-3xl md:text-4xl font-bold text-white">
+                    Ready to Make Smarter Farming Decisions?
+                </h2>
+
+                <p class="text-green-100 mt-5 leading-relaxed">
+                    Start using FertiAI to explore intelligent fertilizer prediction.
+                </p>
+
+                <a href="signup.html"
+                    class="inline-block mt-8 px-8 py-3.5 bg-white text-forest font-bold rounded-lg hover:bg-mint transition">
+                    Get Started →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-[#142D23] text-white">
+
+        <div class="max-w-7xl mx-auto px-6 pt-14 pb-8">
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-white/10">
+
+                <!-- Brand -->
+                <div>
+                    <a href="index.html" class="text-3xl font-extrabold tracking-tight">
+                        Ferti<span class="text-[#74C69D]">AI</span>
+                    </a>
+
+                    <p class="text-gray-400 text-sm leading-7 mt-5 max-w-sm">
+                        Making fertilizer decisions smarter through artificial
+                        intelligence. Helping build a more informed and sustainable
+                        agricultural future.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-[#74C69D]">
+                        Quick Links
+                    </h3>
+
+                    <ul class="mt-5 space-y-3 text-sm text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#about" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="#features" class="hover:text-white transition">Features</a></li>
+                        <li><a href="login.html" class="hover:text-white transition">Login</a></li>
+                    </ul>
+                </div>
+
+                <!-- Project Information -->
+                <div>
+                    <h3 class="text-sm font-bold uppercase tracking-wider text-[#74C69D]">
+                        Our Project
+                    </h3>
+
+                    <p class="text-gray-400 text-sm leading-7 mt-5">
+                        FertiAI is an AI-based smart fertilizer prediction
+                        system developed to support better fertilizer
+                        selection through soil and crop information.
+                    </p>
+
+                    <a href="signup.html"
+                        class="inline-block mt-5 text-sm font-semibold text-[#74C69D] hover:text-white transition">
+                        Get Started →
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Bottom Footer -->
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 pt-7">
+
+                <p class="text-sm text-gray-500">
+                    © 2026 FertiAI. All rights reserved.
+                </p>
+
+                <p class="text-sm text-gray-500">
+                    Smart Soil. Better Farming.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
